@@ -1,0 +1,16 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\Users\galim\OneDrive\Desktop\SPICE\65nm_MOSFET.net
+Start Time: Wed Oct 28 20:10:56 2026
+Options:ALLOW_AMBIGUOUS_MODELS
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 27
+method = trap
+Total elapsed time: 0.210 seconds.
+
+Files loaded:
+C:\Users\galim\OneDrive\Desktop\SPICE\65nm_MOSFET.net
+C:\Users\galim\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\galim\OneDrive\Desktop\SPICE\65nm_bulk.pm
+
