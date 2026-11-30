@@ -2,7 +2,6 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-# 1. Load datasets
 df = pd.read_csv("Q6_Vg.txt", sep="\t")
 df2 = pd.read_csv("q5_vd_0.4.csv")
 
