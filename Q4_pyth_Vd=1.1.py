@@ -2,17 +2,13 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-# 1. Load datasets
-df1 = pd.read_csv("Q2_1.1.txt", sep="\t")  # Linear regime (VDS = 0.05V)
-df2 = pd.read_csv("Q4_U=0_1.1.txt", sep="\t")   # Saturation regime (VDS = 1.1V)
+df1 = pd.read_csv("Q2_1.1.txt", sep="\t")
+df2 = pd.read_csv("Q4_U=0_1.1.txt", sep="\t")
 df3 = pd.read_csv("Q4_Vsat_1.1.txt", sep="\t")
 
 
 fig, ax1 = plt.subplots(1, figsize=(7, 5))
 
-# ==============================================================================
-# SUBPLOT 1: LINEAR SCALE (ID vs VG with Extrapolations)
-# ==============================================================================
 ax1.plot(df1['V1'], np.abs(df1['Id(M1)']), label='$V_{DS} = 1.1\\text{ V}$ No Change', color='tab:blue', linewidth=2)
 ax1.plot(df2['V1'], np.abs(df2['Id(M1)']), label='$V_{DS} = 1.1\\text{ V}$ UA = UB = 0', color='tab:red', linewidth=2)
 ax1.plot(df3['V1'], np.abs(df3['Id(M1)']), label='$V_{DS} = 1.1\\text{ V}$ Vsat*100', color='tab:green', linewidth=2)
